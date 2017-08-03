@@ -1,4 +1,12 @@
 ## Welcome to the OneDriveJavaSDK wiki!
 
-We are currently testing and benchmarking the framework and will update the codebased after the evaluation. If you want to use the code in your project and need help or have questions feel free to ask via email. 
+## Testing
+* Register an OneDrive App
+* Create credentials.properties
+* Run JUnit Tests (wait for Browser)
+* allow requesting App 
+* copy http://localhost?code={code} into popup window
 
+## Deploying
+* setup maven site-maven-plugin
+* mvn build site deploy
